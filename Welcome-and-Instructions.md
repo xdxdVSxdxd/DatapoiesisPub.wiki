@@ -39,3 +39,9 @@ We are currently using:
 * [Chocolat](http://chocolat.insipi.de/)
 
 The CMS comes with a readymade complete publication ([you can browse it here](https://he-r.it/datapoiesispub/)), so that you can play around with it.
+
+## Publication Structure
+
+It all happens inside the standard _index.html_ file, which calls the _script.js_ file in the _js_ subfolder. The _style.css_ file can be freely modified to customize appearance.
+
+The publication structure is found in the _**publication.json**_ file, that can be edited
