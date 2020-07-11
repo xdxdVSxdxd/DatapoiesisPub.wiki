@@ -1,0 +1,41 @@
+# A Datapoietic, File Based, Publication Engine
+
+[Datapoiesis](https://datapoiesis.com/home/) is a project which investigates "data and Artificial Intelligence to create objects and experiences that help human beings and their societies to perceive and comprehend the complex phenomena of our globalized world, and to use these understandings to promote positive change".
+
+This approach is replicated in each part of the project.
+
+For example, **publications** are a complex phenomenon, which is subject to forms of analsys that can be cultural, communicational, narrative etc.
+
+For this, we have started to find ways in which data and computation can help us analyze publications, and to include the analysis into the publication, to promote the idea of advanced, non reductionist ways for comprehension, understanding and knowledge about complex phenomena.
+
+This small, lighweight, file based CMS (Content Management System) was created for this.
+
+# The idea
+
+The idea is simple.
+
+We wanted to create a simple way to edit and publish multi-section online publications that can be seen from two points of view:
+
+1. the point of view of the publication's content (the sections, texts, images etc), and
+2. the publication seen as **DATA**, with which we can use computation to process it and interpret its content, and visualize it to promote other forms of understanding of the publication itself
+
+For this, these will be peculiar publications, which have a **Datapoietic Mode**, which can be turned on or off.
+
+Just like publications in a foreign language with the text translated into your another one, the Datapoietic mode allows you to experience and understand the text/images/etc in multiple ways.
+
+# How does it work
+
+**The CMS is file based.** This means that there is no database, and the content is stored in files using a simple format (below).
+
+This means that there is no server side: everything happens in the client side, in your browser. This is very convenient because the **Datapoietic CMS has no dependencies**: you can just drop it in a folder on your web server and it just works, without the need to install anything else.
+
+The application is written in Javascript, and executes in your browser. Everything is standard HTML and CSS, which you can customize however you please.
+
+We are currently using:
+
+* [JQuery](https://jquery.com/)
+* [D3](https://d3js.org/)
+* [Showdown](http://showdownjs.com/)
+* [Chocolat](http://chocolat.insipi.de/)
+
+The CMS comes with a readymade complete publication ([you can browse it here](https://he-r.it/datapoiesispub/)), so that you can play around with it.
