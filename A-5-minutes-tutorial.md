@@ -72,7 +72,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec commodo tellus ne
 
 # 5. Load a Webserver and Navigate
 
-If you don't have it already, download/install Node/NPM's test http server, run it from the command line in the folder where _index.html_ is.
+If you don't have it already, [download/install Node/NPM's test http server](https://www.npmjs.com/package/http-server), run it from the command line – using the command `http-server` – in the folder where _index.html_ is.
 
 Navigate to [http://127.0.0.1:8080](http://127.0.0.1:8080)
 
