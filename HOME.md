@@ -1,6 +1,6 @@
 # D-PUB: a Datapoietic, File Based, Publication Engine
 
-_**You might want to start with the [A 5 minutes tutorial](A 5 minutes tutorial)**_
+_**You might want to start with the [[A 5 minutes tutorial|A 5 minutes tutorial]]**_
 
 ## Datapoiesis and D-PUB
 
