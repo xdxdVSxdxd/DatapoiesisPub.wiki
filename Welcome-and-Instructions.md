@@ -44,4 +44,19 @@ The CMS comes with a readymade complete publication ([you can browse it here](ht
 
 It all happens inside the standard _index.html_ file, which calls the _script.js_ file in the _js_ subfolder. The _style.css_ file can be freely modified to customize appearance.
 
-The publication structure is found in the _**publication.json**_ file, that can be edited
+The publication structure is found in the _**publication.json**_ file in the [_data_](https://github.com/xdxdVSxdxd/DatapoiesisPub/blob/master/data/publication.json) subfolder, that can be edited to assemble your publication.
+
+_publication.json_ is a file in standart [JSON](https://en.wikipedia.org/wiki/JSON) format that contains a _JSON Object_.
+
+A JSON Object is a thing that starts with a _{_ and ends with a _}_, that contains a series of properties in the format of comma separated lists of
+
+`property_name: [value of the property]`
+
+where _[value of the property]_ can be a simple thing such as a number or a string, or another JSON value, such as another JSON Object or an array of JSON Objects:
+
+`[
+    [JSON Object],
+    [JSON Object],
+    ...
+    [JSON Object]
+]`
