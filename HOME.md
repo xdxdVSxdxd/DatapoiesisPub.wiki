@@ -1,4 +1,4 @@
-# A Datapoietic, File Based, Publication Engine
+# D-PUB: a Datapoietic, File Based, Publication Engine
 
 [Datapoiesis](https://datapoiesis.com/home/) is a project which investigates "data and Artificial Intelligence to create objects and experiences that help human beings and their societies to perceive and comprehend the complex phenomena of our globalized world, and to use these understandings to promote positive change".
 
@@ -12,7 +12,7 @@ This small, lighweight, file based CMS (Content Management System) was created f
 
 # The idea
 
-The idea is simple.
+The idea behind **D-PUB** is simple.
 
 We wanted to create a simple way to edit and publish multi-section online publications that can be seen from two points of view:
 
@@ -185,7 +185,38 @@ In general, the HTML contains 4 main areas, marked by specific ID attributes:
 * **content**: it's where the sections' content goes
 * **datapoiesis**: it's where the Datapoietic visualization mode goes
 
+You will find that the HTML is intually very empty: that's because it gets loaded into the page based on the content of the _data/publication.json_ file.
 
 ## CSS
 
+This is really straightforward: this the CSS file which contains the CSS rules to modify the appearance of the publication.
+
 ## JavaScript
+
+The [js/script.js](https://github.com/xdxdVSxdxd/DatapoiesisPub/blob/master/js/script.js) is the heart of the **D-PUB** CMS: it's where the magic happens.
+
+Below are the descriptions of the principal functions:
+
+* `$(document).ready(function () {` statement: it's JQuery's entry point: you should put in here the things you want executed as soon ad the HTML page skeleton gets loaded
+* `function loadPublication()`: loads the publication.json file and starts the building of the publication according to its contents
+* `function linearize(section)`: transforms the nested, recursive hierarchy of the sections into a flat, linear one, which is useful for next/prev type interactions
+* `function addPrevNext()` and `function addPN(section,k)`: use the `linearize(section)` function to add the object references to each sections about the sections that come before/after it
+*  `function afterBuild()`: invokes after assembling the publication, to create and activate the interface elements which depend on having loaded and prepared the publication
+* `function showTocFromCover()`, `function showContentFromToc()`, `function showTocFromContent()`, `function showDatapoiesisFromContent()`, `function showContentFromDatapoiesis()`: transitions from one section to the other
+* `function buildPublication()`: starts the assemblage of the publication based on the content of the **pubication.json** file
+* `function makeIndex(contenthook)`: prepares the the ToC (Table of Content) in the _contenthook_ HTML element selected with d3 (eg: `d3.select("#toc_padded")`)
+* `function processindexlevel(sections,container)`: the recursive function which lays out the sections and all their subsections into the HTML element selected with d3; it is used both in the preparation of the full ToC and at the bottom of the sections, to prepare the navigation to the subsections they might have
+* `function loadSectionInContent(ns)`: prepares the loading of the content panel to load the content of the **ns** section (prepares interface elements etc; then calls `loadcontentindiv` function to actually load it
+* `function addlabeltoimages()`: in the markdown files, whatever is found in the _title_ attribute of the images is added to the HTML as a _span_ element to contain it as a label, which can be styles through the CSS, using  the class _imagelabel_; this function also adds a link element to the sections' images, to prepare them to be visualized in a lighbox and as a section image gallery (we're using [Chocolat](http://chocolat.insipi.de/#download) for this)
+* `function loadcontentindiv(divid,urlo)`: loads the markdown file found at **urlo**, transforms it into HTML using [Showdown's Markdown syntax](http://showdownjs.com/) and loads into the HTML element referenced in **divid**
+* `function compute()`: this function is called when the **datapoietic mode** is invoked from the interface [see below]
+
+## Datapoiuietic Mode
+
+Out-of-the-box, when you invoke the **datapoietic mode** from a section by clicking the  **D icon** up top:
+
+* the text of the section itself is used as data
+* it is cleaned using the _stopwords_ files which can be found in the _assets_ folder (in the language contained in the _language_ variable in the javascript
+* is processes, to understand which words are related with which other words, obtaining a _graph_ network structure, with _nodes_ and _links_
+* this hierarchical data structure is visualized using a [force-directed graph using D3](https://github.com/d3/d3-force)
+
