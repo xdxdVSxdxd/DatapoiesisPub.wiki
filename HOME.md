@@ -211,7 +211,7 @@ Below are the descriptions of the principal functions:
 * `function loadcontentindiv(divid,urlo)`: loads the markdown file found at **urlo**, transforms it into HTML using [Showdown's Markdown syntax](http://showdownjs.com/) and loads into the HTML element referenced in **divid**
 * `function compute()`: this function is called when the **datapoietic mode** is invoked from the interface [see below]
 
-## Datapoiuietic Mode
+## Datapoietic Mode
 
 Out-of-the-box, when you invoke the **datapoietic mode** from a section by clicking the  **D icon** up top:
 
