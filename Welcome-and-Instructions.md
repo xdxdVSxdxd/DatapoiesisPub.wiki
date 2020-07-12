@@ -86,5 +86,26 @@ In the _configuration_ property we can set
 * the publication's subtitle
 * the cover image URL
 
-_**NOTE ABOUT URLs**: the urls here and elsewhere can be from anywhere, both local to your server, and anywhere on the Internet. They are relative to the *index.html* file and, when they are absolute, remember to start them with the *http://* or *https://* prefix as required. _
+**_NOTE ABOUT URLs_**: here and elsewhere, the urls can be from anywhere, both local to your server, and anywhere on the Internet. They are relative to the *index.html* file and, when they are absolute, remember to start them with the *http://* or *https://* prefix as required.
 
+**_Other note about URLs_**: if you have some absolute URLs from other websites, remember to 1) licence and give credit, and 2) some websites do not allow their contents (for example: images) to be linked from other websites, therefore you must take [HTTP CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)into account.
+
+The _sections_ property contains an array of _Section JSON objects_, each of which has the following format:
+
+```JSON
+{
+    "title": "the title of the section",
+    "datafile": "URL of a markdown file that contains the body of the section",
+    "sections": [
+        Section objects describind the sub-sections
+    ]
+}
+```
+
+Let's go through them:
+
+* **title**: a string with the title of the section
+* **datafile**: _(optional)_: a string with the URL of a markdown file (we are using the [Showdown's Markdown syntax](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax) ), absolute or relative to the **index.html** file.
+* **sections**: _(optional)_: a JSON array containing _Section JSON obects_ of the subsections
+
+make examples
