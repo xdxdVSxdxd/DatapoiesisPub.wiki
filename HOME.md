@@ -154,9 +154,15 @@ The content in the Sections' data files follows the [Showdown's Markdown syntax]
 Note that also in the case of the markdown files, the URLs are indicated as absolute, or as _relative to the index.html file _in the main folder.
 
 
+***
+
+
+
 # Some details for developers
 
-The mail files to interact with to customize and develop thin simple platform are:
+**NOTE:** this information below is of interest mainly to developers and desginers who wish to extend the functionalities of D-PUB.
+
+The main files to interact with to customize and develop thin simple platform are:
 
 * [index.html](https://github.com/xdxdVSxdxd/DatapoiesisPub/blob/master/index.html)
 * [css/style.css](https://github.com/xdxdVSxdxd/DatapoiesisPub/blob/master/css/style.css)
@@ -218,5 +224,10 @@ Out-of-the-box, when you invoke the **datapoietic mode** from a section by click
 * the text of the section itself is used as data
 * it is cleaned using the _stopwords_ files which can be found in the _assets_ folder (in the language contained in the _language_ variable in the javascript
 * is processes, to understand which words are related with which other words, obtaining a _graph_ network structure, with _nodes_ and _links_
-* this hierarchical data structure is visualized using a [force-directed graph using D3](https://github.com/d3/d3-force)
+* this hierarchical data structure is visualized using a [force-directed graph layout using D3](https://github.com/d3/d3-force)
 
+Describing the way in which the visualization is built is well beyond the scope of these instructions, and there are many tutorials online.
+
+Here, we wish to highlght the fact that the **compute()** function if the entry point that is activated do display the datapoietic interpretation of the text.
+
+If in the **compute()** function you use the content of the publication, eventually mixing it with other data, to draw a visualization or other interactive experience, and you output this visualization into the `<div id="graph"></div>` HTML element, it will be correctly shown in the experience.
