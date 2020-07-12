@@ -27,7 +27,7 @@ Just like publications in a foreign language with the text translated into your 
 
 **The CMS is file based.** This means that there is no database, and the content is stored in files using a simple format (below).
 
-This means that there is no server side: everything happens in the client side, in your browser. This is very convenient because the **Datapoietic CMS has no dependencies**: you can just drop it in a folder on your web server and it just works, without the need to install anything else.
+This means that there is no server side: everything happens in the client side, in your browser. This is very convenient because the **D-Pub CMS has no dependencies**: you can just drop it in a folder on your web server and it just works, without the need to install anything else.
 
 The application is written in Javascript, and executes in your browser. Everything is standard HTML and CSS, which you can customize however you please.
 
