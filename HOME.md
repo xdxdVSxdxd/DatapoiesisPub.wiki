@@ -152,3 +152,40 @@ For example, these are all perfectly valid _Section JSON obects_:
 The content in the Sections' data files follows the [Showdown's Markdown syntax](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax) which is very similar to Wikipedia and GitHub's syntax.
 
 Note that also in the case of the markdown files, the URLs are indicated as absolute, or as _relative to the index.html file _in the main folder.
+
+
+# Some details for developers
+
+The mail files to interact with to customize and develop thin simple platform are:
+
+* [index.html](https://github.com/xdxdVSxdxd/DatapoiesisPub/blob/master/index.html)
+* [css/style.css](https://github.com/xdxdVSxdxd/DatapoiesisPub/blob/master/css/style.css)
+* [js/script.js](https://github.com/xdxdVSxdxd/DatapoiesisPub/blob/master/js/script.js)
+
+## HTML
+
+The current HTML contains all the things that are needed to make the CMS work. You can move them around, add as many as you like, but if you remove some you might find that things may stop working, as there may be some code that references it. It might help to look at the JavaScript console log to see which errors you are getting. For example, if you are getting an some error at a line of code which contains something like
+
+```javascript
+$("#next").click(function(){ ....
+```
+
+it may be that you have removed or changed in some way the
+
+```HTML
+<div id="next"></div>
+```
+
+element in the HTML file, which is used for navigation, to proceed to the next section.
+
+In general, the HTML contains 4 main areas, marked by specific ID attributes:
+
+* **cover**: it's where the cover goes
+* **toc**: it's where the Table of Content goes
+* **content**: it's where the sections' content goes
+* **datapoiesis**: it's where the Datapoietic visualization mode goes
+
+
+## CSS
+
+## JavaScript
