@@ -108,4 +108,41 @@ Let's go through them:
 * **datafile**: _(optional)_: a string with the URL of a markdown file (we are using the [Showdown's Markdown syntax](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax) ), absolute or relative to the **index.html** file.
 * **sections**: _(optional)_: a JSON array containing _Section JSON obects_ of the subsections
 
-make examples
+For example, these are all perfectly valid _Section JSON obects_:
+
+```JSON
+{
+    "title": "Introduction",
+    "datafile": "sections/Indtroduction.txt"
+}
+```
+
+```JSON
+{
+    "title": "The Beginning",
+}
+```
+
+```JSON
+{
+    "title": "Section 1",
+    "datafile": "sections/Introduction_for_section_1.txt",
+    "sections": [
+    	{
+    		"title": "1.1 A mysterious title",
+    		"datafile": "sections/somemarkdownfile.txt",
+    	},
+    	{
+    		"title": "1.2 Another mysterious title",
+    		"datafile": "sections/someothermarkdownfile.txt",
+    	}
+    ]
+}
+```
+
+```JSON
+{
+    "title": "Introduction",
+    "datafile": "https://somedomain.comm/sections/amarkdownfile.txt"
+}
+```
