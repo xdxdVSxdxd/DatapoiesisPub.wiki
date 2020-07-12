@@ -146,3 +146,9 @@ For example, these are all perfectly valid _Section JSON obects_:
     "datafile": "https://somedomain.comm/sections/amarkdownfile.txt"
 }
 ```
+
+## The content in the Sections' data files
+
+The content in the Sections' data files follows the [Showdown's Markdown syntax](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax) which is very similar to Wikipedia and GitHub's syntax.
+
+Note that also in the case of the markdown files, the URLs are indicated as absolute, or as _relative to the index.html file _in the main folder.
