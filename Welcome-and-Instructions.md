@@ -54,9 +54,37 @@ A JSON Object is a thing that starts with a _{_ and ends with a _}_, that contai
 
 where _[value of the property]_ can be a simple thing such as a number or a string, or another JSON value, such as another JSON Object or an array of JSON Objects:
 
-`[
-    [JSON Object],
-    [JSON Object],
+```JSON
+[
+    JSON_Object,
+    JSON_Object,
     ...
-    [JSON Object]
-]`
+    JSON_Object
+]
+```
+
+## the _publication.json_ file
+
+The _publication.json_ is composed like this:
+
+```JSON
+{
+    "configuration": {
+		"title": "This is the title of your publication",
+		"subtitle": "this is the publication's subtitle",
+		"coverimage": "images/cover.jpg"
+    },
+    "sections": [
+        list of Section objects
+    ]
+}
+```
+
+In the _configuration_ property we can set
+
+* the publication's title
+* the publication's subtitle
+* the cover image URL
+
+_**NOTE ABOUT URLs**: the urls here and elsewhere can be from anywhere, both local to your server, and anywhere on the Internet. They are relative to the *index.html* file and, when they are absolute, remember to start them with the *http://* or *https://* prefix as required. _
+
